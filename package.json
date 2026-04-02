@@ -3,8 +3,8 @@
   "name": "html5-security-cam",
   "version": "0.0.0",
   "dependencies": {
-    "socket.io": "~0.9.6",
-    "express": "~2.5.9"
+    "socket.io": "~4.8.3",
+    "express": "~5.2.1"
   },
   "devDependencies": {},
   "optionalDependencies": {},
